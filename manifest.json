@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-09-21T13:16:37.056Z",
- "commit": "cb5085cfc4ad8aaab1411de030c17517302693be",
+ "generated": "2026-12-04T21:24:36.817Z",
+ "commit": "a24de8a2f0ba76ef373d56b5f71c474e44467ade",
  "packages": {
   "addon-clanarena": {
    "bytes": 14053038,
@@ -3069,7 +3069,7 @@
    ]
   },
   "sv-configs": {
-   "bytes": 743223,
+   "bytes": 743249,
    "files": [
     {
      "path": "ktx/SETUP_FFA_CTF.txt",
@@ -4163,8 +4163,8 @@
     },
     {
      "path": "ktx/server.cfg",
-     "size": 922,
-     "sha256": "a4f3254251aaa4ef8385f219ee64bf0200d8b2d7191adef5aeae00f81fc05eaf"
+     "size": 948,
+     "sha256": "f178d8725c76b018ec603d8254dcdbb42e895c1a9c5ecce5552e07810d78e9a6"
     }
    ]
   },
