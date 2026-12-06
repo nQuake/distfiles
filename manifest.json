@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-04T21:24:36.817Z",
- "commit": "a24de8a2f0ba76ef373d56b5f71c474e44467ade",
+ "generated": "2026-12-06T06:57:36.194Z",
+ "commit": "befcaca47d665045271d7d27886d3f8e66eb5411",
  "packages": {
   "addon-clanarena": {
    "bytes": 14053038,
@@ -139,7 +139,7 @@
    ]
   },
   "gpl": {
-   "bytes": 29539162,
+   "bytes": 29539147,
    "files": [
     {
      "path": "LICENSE",
@@ -203,8 +203,8 @@
     },
     {
      "path": "ezquake/ezquake.pk3",
-     "size": 6351719,
-     "sha256": "bee7adfa5d1ee92b3e5610496e06f21908c0f380bcfbaf4c400e4c011c523931"
+     "size": 6351704,
+     "sha256": "b781c6e54f59b9594313dc1093bc8340d69030d27e21efa59fce3c6f741b16f5"
     },
     {
      "path": "ezquake/gnu.txt",
